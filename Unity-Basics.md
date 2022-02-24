@@ -13,6 +13,15 @@ Learn the basics of Unity, including editor features, scenes, objects, component
 
 
 ## <a name="Downloads"></a>Downloads
+
+To get started, download the Unity Hub and the Unity Editor from [Unity's website](https://unity3d.com/get-unity/download).  
+ 
+The Unity Hub is an application for managing your Unity projects and installations. The Unity Hub also provides access to learning and community resources.  
+
+The Unity Editor is available to download in multiple versions. These include recent releases on which new features are tested, and long term support (LTS) releases, which are more stable. 
+
+> This document is updated for Unity Hub 3.0.1 and Unity Editor LTS release 2020.3.28f1.
+
 ## <a name="CreatingProj"></a>Creating a new project
 ## <a name="EPanels"></a>Editor panels
 ## <a name="EToolbar"></a>Editor toolbar
