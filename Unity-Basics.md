@@ -73,7 +73,7 @@ In the **Scene** panel, you can move the camera to get a better look at objects 
 |Change movement speed|Right-click and hold on scene, scroll with mouse wheel|
 |Zoom in on an object|Select object in **Hierarchy** pane, hold **Shift**, press **F**|
 
-## <a name="AddManObj"></a>Adding and manipulating objects
+## <a name="AddManipObj"></a>Adding and manipulating objects
 
 To build a new scene, you start by adding objects. After you add an object, you can manipulate its position, rotation, and scale. In this section, you will add a 3D cube object to your project’s default scene and then move, rotate, and scale the cube.
 
@@ -101,14 +101,46 @@ In this section, you will create a new object and then add components to turn it
     2. Ensure the object is selected. To do so, you can select its name in the **Hierarchy** panel.
     3. In the **Inspector** panel, enter a unique name for the object. 
 
-2. Add the mesh filter component to give the object a shape.
+1. Add the mesh filter component to give the object a shape.
     1. In the **Inspector** panel, select **Add Component**. 
     1. Select **Mesh** > **Mesh Filter**.
     1. In the **Mesh** field, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Selection-Button.png) to open the **Select Mesh** window.
     1. Select **Sphere**. 
     1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the Select Mesh window.
-   A mesh filter adds a shape but no visual. After the next step, the sphere will be visible.
+> A mesh filter adds a shape but no visual. After the next step, the sphere will be visible.
 
+1. Add the mesh renderer component so that you can see the object’s shape and set its material.
+    1. In the **Inspector** panel, select **Add Component**. 
+    1. Select **Mesh** > **Mesh Renderer**. The object becomes visible as a pink sphere. 
+    1. Expand the **Materials** section so that the field for selecting a material is visible. 
+    1. On the field in the **Materials** section, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Selection-Button.png) to open the **Select Material** window.
+    1. Select a material. Optionally, you can [create your own material](#CreatingMat) and then select it here.
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the **Select Material** window.
+
+1. Add the Rigidbody physics component so that the object is affected by gravity.
+    1. In the **Inspector** panel, select **Add Component**. 
+    1. Select **Physics** > **Rigidbody**.
+    1. Ensure that the **Use Gravity** check box is selected.
+
+1. Position the object in view of the scene’s main camera and test its behaviour. 
+    1. In the **Hierarchy** panel, select **Main Camera**. A preview of the main camera’s view appears in the corner of the **Scene** panel. 
+    1. Ensure that the object is in view of the main camera. 
+    1. Select the **Game** panel. 
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Play-Button.png) to preview the scene. The object is in view of the camera and then falls. 
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Play-Button.png) again to reset the object’s position. 
+
+1. Add a sphere collider component to the object so that it can interact with other objects.
+    1. In the **Inspector** panel, select **Add Component**. 
+    1. Select **Physics** > **Sphere Collider**. 
+
+1. Add a flat object (a plane) for the sphere to collide with.
+    1. In the **Hierarchy** panel, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Add-Menu.png) and then select **3D Object** > **Plane**. 
+    1. Position the plane object below the sphere object and in view of the main camera.
+    1. Using the Rotate Tool, tilt the plane object slightly so that the sphere object will roll off.
+
+1. Test the interaction of the two objects.
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Play-Button.png) to preview the scene. The sphere object falls, hits the plane object, rolls off the edge of the plane object, and then continues to fall. 
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Play-Button.png) again to reset the sphere object’s position. 
 
 ## <a name="CreatingMat"></a>Creating a material
 
