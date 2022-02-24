@@ -8,7 +8,7 @@ GitHub Pages:
 
 Repo Folders: 
 
-* [**WritingSamples:**](https://github.com/can-dea/projects/tree/main/WritingSamples) Contains a PDF version of the Unity Basics document linked above.
+* [**WritingSamples:**](https://github.com/can-dea/projects/tree/main/WritingSamples) Contains a PDF version of the Unity Basics guide linked above. I created this version in Microsoft Word.
 * [**UnityLearn-CreatorKit-RPG:**](https://github.com/can-dea/projects/tree/main/UnityLearn-CreatorKit-RPG/CreatorKit-RPG) Contains files for the Unity Learn Creator Kit RPG tutorial, which I completed on Feb 22, 2022.
 * [**UnityLearn-CreatorKit-BeginnerCode:**](https://github.com/can-dea/projects/tree/main/UnityLearn-CreatorKit-BeginnerCode/CreatorKit-BeginnerCode) Contains files for the Unity Learn Creator Kit Beginner Code tutorial, which is 75% complete at Feb 23, 2022.
 
