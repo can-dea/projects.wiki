@@ -52,12 +52,12 @@ This section describes six commonly used buttons for navigating scenes and manip
 
 |Button|Tooltip|Description|
 |---|---|---|
-|https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Hand-Tool.png|Hand Tool|Allows you to pan around the scene using left-click.|
-|https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Move-Tool.png|Move Tool|Allows you to move an object freely or on directional axes.|
-|https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Rotate-Tool.png|Rotate Tool|Allows you to rotate an object freely or on directional axes.|
-|https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Scale-Tool.png|Scale Tool|Allows you to resize an object freely or on direction axes. |
-|https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Rect-Tool.png|Rect Tool|Allows you to resize an object on one axis.|
-|https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Combined-Tool.png|Move, Rotate or Scale selected objects|Allows you to move, rotate, and resize an object.|
+|![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Hand-Tool.png)|Hand Tool|Allows you to pan around the scene using left-click.|
+|![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Move-Tool.png)|Move Tool|Allows you to move an object freely or on directional axes.|
+|![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Rotate-Tool.png)|Rotate Tool|Allows you to rotate an object freely or on directional axes.|
+|![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Scale-Tool.png)|Scale Tool|Allows you to resize an object freely or on direction axes. |
+|![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Rect-Tool.png)|Rect Tool|Allows you to resize an object on one axis.|
+|![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Combined-Tool.png)|Move, Rotate or Scale selected objects|Allows you to move, rotate, and resize an object.|
 
 ## <a name="SceneCam"></a>Scene camera controls
 ## <a name="AddManObj"></a>Adding and manipulating objects
