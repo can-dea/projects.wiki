@@ -1,4 +1,3 @@
-# Unity Basics
 Learn the basics of Unity, including editor features, scenes, objects, components, materials, and physics.
 > This document is based on [Code Monkey's Unity tutorial](https://www.youtube.com/watch?v=E6A4WvsDeLE&list=PLzDRvYVwl53vxdAPq8OznBAdjf0eeiipT&index=2) on YouTube.
 
