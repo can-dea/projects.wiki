@@ -6,7 +6,7 @@ GitHub Pages:
 
 * [**Unity Basics guide**](https://github.com/can-dea/projects/wiki/Unity-Basics): I created this guide about the basics of the Unity Editor using Markdown. 
 
-Repo folders: 
+Repo Folders: 
 
 * [**WritingSamples:**](https://github.com/can-dea/projects/tree/main/WritingSamples) Contains a PDF version of the Unity Basics document linked above.
 * [**UnityLearn-CreatorKit-RPG:**](https://github.com/can-dea/projects/tree/main/UnityLearn-CreatorKit-RPG/CreatorKit-RPG) Contains files for the Unity Learn Creator Kit RPG tutorial, which I completed on Feb 22, 2022.
