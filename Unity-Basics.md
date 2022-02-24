@@ -81,7 +81,7 @@ You add objects from the **Hierarchy** panel. To add a 3D cube, select ![](https
 
 ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Screenshots/Cube-Selected.png)
 
-Using the Move, Rotate, and Scale tools on the [toolbar](EToolbar), you can manipulate an object in two ways:
+Using the Move, Rotate, and Scale tools on the [toolbar](#EToolbar), you can manipulate an object in two ways:
 
 * To move, rotate, or scale on the x, y, or z axis, left-click and hold the red, green, or blue axis handle, and then drag your cursor. 
 * To move, rotate, or scale freely, left-click and hold the shape in the center of the object, and then drag your cursor. 
@@ -90,6 +90,24 @@ The appearances of the red, green, and blue axis handles and center shapes diffe
 
 ## <a name="AddObjComp"></a>Adding object components
 
+Components are object properties that you use to make an object look and behave a certain way. For example, you use components to add meshes and mesh renderers, materials, and colliders.
+
+You add components to an object using the **Inspector** panel. Each new object you create is assigned a name and has, at minimum, the Transform component, which stores the position, rotation, and scale of the object. Each additional component you add has a set of unique properties you can configure. 
+
+In this section, you will create a new object and then add components to turn it into a sphere that rolls off a flat object (a plane). 
+
+1. Create an empty object and name it.
+    1. In the **Hierarchy** panel, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Add-Menu.png) and then select **Create Empty**.
+    2. Ensure the object is selected. To do so, you can select its name in the **Hierarchy** panel.
+    3. In the **Inspector** panel, enter a unique name for the object. 
+
+2. Add the mesh filter component to give the object a shape.
+    1. In the **Inspector** panel, select **Add Component**. 
+    1. Select **Mesh** > **Mesh Filter**.
+    1. In the **Mesh** field, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Selection-Button.png) to open the **Select Mesh** window.
+    1. Select **Sphere**. 
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the Select Mesh window.
+   A mesh filter adds a shape but no visual. After the next step, the sphere will be visible.
 
 
 ## <a name="CreatingMat"></a>Creating a material
