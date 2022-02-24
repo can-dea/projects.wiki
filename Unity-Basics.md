@@ -74,5 +74,24 @@ In the **Scene** panel, you can move the camera to get a better look at objects 
 |Zoom in on an object|Select object in **Hierarchy** pane, hold **Shift**, press **F**|
 
 ## <a name="AddManObj"></a>Adding and manipulating objects
+
+To build a new scene, you start by adding objects. After you add an object, you can manipulate its position, rotation, and scale. In this section, you will add a 3D cube object to your project’s default scene and then move, rotate, and scale the cube.
+
+You add objects from the **Hierarchy** panel. To add a 3D cube, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Add-Menu.png) in the **Hierarchy** panel to open the menu, and then select **3D Object** > **Cube**. In the **Scene** panel, a cube appears:
+
+![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Screenshots/Cube-Selected.png)
+
+Using the Move, Rotate, and Scale tools on the [toolbar](EToolbar), you can manipulate an object in two ways:
+
+* To move, rotate, or scale on the x, y, or z axis, left-click and hold the red, green, or blue axis handle, and then drag your cursor. 
+* To move, rotate, or scale freely, left-click and hold the shape in the center of the object, and then drag your cursor. 
+
+The appearances of the red, green, and blue axis handles and center shapes differ for moving, rotating, and scaling objects. When you use the combined tool for moving, rotating, and scaling an object at once, all three variations of the axis handles and center shapes appear for you to use. 
+
 ## <a name="AddObjComp"></a>Adding object components
+
+
+
 ## <a name="CreatingMat"></a>Creating a material
+
+
