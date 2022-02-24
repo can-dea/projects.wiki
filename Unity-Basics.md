@@ -109,7 +109,7 @@ In this section, you will create a new object and then add components to turn it
     1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the Select Mesh window.
 > A mesh filter adds a shape but no visual. After the next step, the sphere will be visible.
 
-1. Add the mesh renderer component so that you can see the object’s shape and set its material.
+1. <a name="MeshRenderer">Add the mesh renderer component so that you can see the object’s shape and set its material.</a>
     1. In the **Inspector** panel, select **Add Component**. 
     1. Select **Mesh** > **Mesh Renderer**. The object becomes visible as a pink sphere. 
     1. Expand the **Materials** section so that the field for selecting a material is visible. 
@@ -144,4 +144,22 @@ In this section, you will create a new object and then add components to turn it
 
 ## <a name="CreatingMat"></a>Creating a material
 
+You can create a custom material and then select it [when configuring an object’s mesh renderer component](#MeshRenderer) in the **Inspector** panel. In this section, you will create a custom material using the default shader. Then, you will customize the albedo property, which controls the material’s texture and colour. 
+
+To create a basic custom material:
+
+1. In the **Project** panel, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Add-Menu.png) and then select **Material**. The new material’s properties appear in the **Inspector** panel. 
+1. Ensure the **Shader** field is set to **Standard**. This is the default shader for new materials. 
+1. Select a texture:
+    1. On the left of the **Albedo** label, select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Selection-Button.png) to open the **Select Texture** window.
+    1. Select a texture.
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the **Select Texture** window.
+1. Select a colour: 
+    1. On the right of the **Albedo** label, select the white rectangle to open the **Color** window. 
+    1. Select a colour. 
+    1. Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Menu-and-Selection/Close-Button.png) to close the Color window.
+> The white rectangle in step 4.a. changes to match the colour you selected.
+1. Give the new material a unique name:
+    1. In the **Project** panel, locate the material file, right-click it, and then select **Rename**. 
+    1. Press **Enter** to save your changes.
 
