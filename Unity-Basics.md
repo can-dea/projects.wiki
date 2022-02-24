@@ -28,10 +28,10 @@ You create new projects from the Unity Hub. A number of templates are available 
 
 To create a new 3D project: 
 
-1. In the Unity Hub, on the Projects tab, select New project. 
-1. From the list of templates, select 3D. 
-1. In the Project name field, enter a name for your new project.
-1. Select Create project. Your new Unity project opens in the Unity Editor. 
+1. In the Unity Hub, on the **Projects** tab, select **New project**. 
+1. From the list of templates, select **3D**. 
+1. In the **Project name** field, enter a name for your new project.
+1. Select **Create project**. Your new Unity project opens in the Unity Editor. 
 
 ## <a name="EPanels"></a>Editor panels
 
@@ -60,6 +60,19 @@ This section describes six commonly used buttons for navigating scenes and manip
 |![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Combined-Tool.png)|Move, Rotate or Scale selected objects|Allows you to move, rotate, and resize an object.|
 
 ## <a name="SceneCam"></a>Scene camera controls
+
+In the **Scene** panel, you can move the camera to get a better look at objects you add to the scene. 
+
+|Outcome|Action|
+|---|---|
+|Rotate view from current position|Right-click and hold on scene, drag cursor|
+|Orbit a central point in the scene|Hold **Alt**, left-click and hold on scene, drag cursor|
+|Zoom in or out on scene|Hold **Alt**, right-click and hold on scene, drag cursor|
+|Pan around scene|Select ![](https://github.com/can-dea/projects/blob/main/WritingSamples/Unity-Basics-Images/Toolbar/Hand-Tool.png) on toolbar, left-click and hold on scene, drag cursor|
+|Move directionally|Right-click and hold on scene, use **W**, **A**, **S**, **D**, **Q**, and **E** keys|
+|Change movement speed|Right-click and hold on scene, scroll with mouse wheel|
+|Zoom in on an object|Select object in **Hierarchy** pane, hold **Shift**, press **F**|
+
 ## <a name="AddManObj"></a>Adding and manipulating objects
 ## <a name="AddObjComp"></a>Adding object components
 ## <a name="CreatingMat"></a>Creating a material
